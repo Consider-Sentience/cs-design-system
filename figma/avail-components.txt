@@ -64,8 +64,9 @@ AVAIL Assistant bar chart [COMP 768xHUG] V gap16 pad24 fill:#EDEEF1 stroke:#C97C
   Every bar has its value printed, so color is never the only cue (rust on cloud is 2.8:1).
 AVAIL Result cell [COMP SET 120xHUG] H gap6 center ; prop State = Cited | Cited some | Not cited | Unavailable | Checking
   One cell of the tracker's by-question grid (one question x one assistant, latest run). Each question is asked 3 times per run.
-  dot 7x7: color/status-pass if any answer cited the org, color/status-fail if none, color/slate@0.55 while checking or unavailable
-  label body/small Regular 13 #1B2430: "Cited" / "Cited 2 of 3" (underlined link to the matched page) ; "Not cited (3)" ; "Unavailable" ; "…"
+  dot 7x7: filled color/status-pass = cited every time ; outlined color/status-pass (stroke 1.5) = some of the time ; filled color/status-fail = never ; color/slate@0.55 while checking or unavailable
+  label body/small Regular 13 #1B2430, always "Cited X of N": "Cited 3 of 3" / "Cited 2 of 3" (underlined link to the matched page) ; "Cited 0 of 3" ; "Unavailable" ; "…"
+  caption under the grid (avail/caption 12, cloud @70%): explains the 3 repeats and the three dot states
 Icons [COMP 14x14]: Icon / Plus, Icon / Upload, Icon / Copy (stroke #C97C2E 1.5), Icon / Chevron down (12x12, stroke #1B2430)
 AVAIL Primary button - large [COMP 176x158]
   Default [COMP 132x48] H gap8 pad12,16,12,16 CC fill:#C97C2E r100 ; "learn more" Plex Regular 16/150% ls2% UPPER #EDEEF1
