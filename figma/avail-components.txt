@@ -62,6 +62,10 @@ AVAIL Assistant bar chart [COMP 768xHUG] V gap16 pad24 fill:#EDEEF1 stroke:#C97C
   caption V gap4: "It depends on the assistant" avail/finding UPPER #C97C2E ; "When a question didn't name an organization, the share of each assistant's answers that linked to any of the 10 organizations" Regular 14 #1B2430
   rows V gap12: name 120 wide | track FILL x12 r4 fill:#4A4E55@0.1 with value bar fill:#C97C2E r4 (width = share) | "48%" 56 wide right-aligned, Medium #1B2430
   Every bar has its value printed, so color is never the only cue (rust on cloud is 2.8:1).
+AVAIL Result cell [COMP SET 120xHUG] H gap6 center ; prop State = Cited | Cited some | Not cited | Unavailable | Checking
+  One cell of the tracker's by-question grid (one question x one assistant, latest run). Each question is asked 3 times per run.
+  dot 7x7: color/status-pass if any answer cited the org, color/status-fail if none, color/slate@0.55 while checking or unavailable
+  label body/small Regular 13 #1B2430: "Cited" / "Cited 2 of 3" (underlined link to the matched page) ; "Not cited (3)" ; "Unavailable" ; "…"
 Icons [COMP 14x14]: Icon / Plus, Icon / Upload, Icon / Copy (stroke #C97C2E 1.5), Icon / Chevron down (12x12, stroke #1B2430)
 AVAIL Primary button - large [COMP 176x158]
   Default [COMP 132x48] H gap8 pad12,16,12,16 CC fill:#C97C2E r100 ; "learn more" Plex Regular 16/150% ls2% UPPER #EDEEF1
