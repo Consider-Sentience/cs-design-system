@@ -7,7 +7,7 @@ Input panel [COMP 806x2057]   one form for single checks and tracked lists
     intro [FRAM FILLxHUG] V padBottom16 (so intro -> first field = 40) ; "Pick an animal advocacy organization and add your questions. We'll ask Claude, Perplexity, ChatGPT, and Gemini, and check whether each answer cites that organization's own website." avail/panel-intro Medium 16/160% ls-0.5% #4A4E55 centered
     field [FRAM FILL] V gap12 ; every field after the first adds padTop8 (fields sit 32 apart)
       label+description [FRAM FILL] V gap4
-        label avail/field-label Medium 14 ls2% UPPER #C97C2E
+        label avail/field-label Medium 14 ls-0.5% UPPER #C97C2E
         description avail/field-description Regular 13/160% #4A4E55 (#EDEEF1 on the navy tracker page)
       input
     1 Organization: "Choose the organization whose website we look for in each answer." -> Input - Organization
@@ -42,7 +42,7 @@ Input - Text [COMP 740x146]
   State=default [COMP 700x45] H pad0,16 CM fill:#FFFFFF stroke:#4A4E55@0.55/1 r4 ; placeholder "you@example.org" avail/form-field 15 #4A4E55@0.55
   State=focus: stroke:#C97C2E/1
 AVAIL Small button [COMP SET] props: Label (text), Icon (instance swap: Icon / Plus, Upload, Copy)
-  State=Default [COMP HUG] H gap8 pad7,12,7,12 CM fill:#EDEEF1 stroke:#4A4E55/1 r100 ; icon 14 rust ; label avail/small-button Regular 11/16 ls2% UPPER #1B2430
+  State=Default [COMP HUG] H gap8 pad7,12,7,12 CM fill:#EDEEF1 stroke:#4A4E55/1 r100 ; icon 14 rust ; label avail/small-button Regular 11/16 ls-0.5% UPPER #1B2430
   State=Hover: fill:#4A4E55 ; label #EDEEF1 ; icon #EDEEF1
   Used for: Add sample (+ chevron in code), Upload CSV, Copy link, Pause / Resume, Delete tracker (confirm state: status-fail fill, white text)
 AVAIL Toggle - secondary [COMP SET] Selected=Once | Weekly | Monthly
@@ -56,7 +56,7 @@ AVAIL Add sample menu [COMP 560xHUG] V r4 fill:#FFFFFF fx:DROP_SHADOW blur12 #00
   Empty: "All sample questions added." 15 #4A4E55@0.55
 AVAIL Finding card [COMP 372xHUG] V gap8 pad24 fill:#EDEEF1 stroke:#C97C2E/1 r8 ; props Context, Stat, Label
   context "When a question named the organization" Regular 14/160% #1B2430 (13 on mobile)
-  stat "80% of answers" avail/finding Medium 18 ls2% UPPER #C97C2E (16 on mobile)
+  stat "80% of answers" avail/finding Medium 18 ls-1% UPPER #C97C2E (16 on mobile)
   label "linked to that organization's own website" Regular 14/160% #1B2430 (13 on mobile)
 AVAIL Assistant bar chart [COMP 768xHUG] V gap16 pad24 fill:#EDEEF1 stroke:#C97C2E/1 r8
   caption V gap4: "It depends on the assistant" avail/finding UPPER #C97C2E ; "When a question didn't name an organization, the share of each assistant's answers that linked to any of the 10 organizations" Regular 14 #1B2430
@@ -69,17 +69,17 @@ AVAIL Result cell [COMP SET 120xHUG] H gap6 center ; prop State = Cited | Cited 
   caption under the grid (avail/caption 12, cloud @70%): explains the 3 repeats and the three dot states
 Icons [COMP 14x14]: Icon / Plus, Icon / Upload, Icon / Copy (stroke #C97C2E 1.5), Icon / Chevron down (12x12, stroke #1B2430)
 AVAIL Primary button - large [COMP 176x158]
-  Default [COMP 132x48] H gap8 pad12,16,12,16 CC fill:#C97C2E r100 ; "learn more" Plex Regular 16/150% ls2% UPPER #EDEEF1
-  Variant2 (hover) [COMP 134x48] fill:#1B2430 r100 ; Plex Medium 16/150% ls2% UPPER #EDEEF1
+  Default [COMP 132x48] H gap8 pad12,16,12,16 CC fill:#C97C2E r100 ; "learn more" Plex Regular 16/150% ls-0.5% UPPER #EDEEF1
+  Variant2 (hover) [COMP 134x48] fill:#1B2430 r100 ; Plex Medium 16/150% ls-0.5% UPPER #EDEEF1
 AVAIL Primary button - mobile [COMP 150x144]
-  Default [COMP 107x41] H gap8 pad10,14,10,14 CC fill:#C97C2E r100 ; "run check" Plex Regular 14/150% ls2% UPPER #EDEEF1
-  Variant2 [COMP 108x41] fill:#1B2430 r100 ; Plex Medium 14/150% ls2% UPPER #EDEEF1
+  Default [COMP 107x41] H gap8 pad10,14,10,14 CC fill:#C97C2E r100 ; "run check" Plex Regular 14/150% ls-0.5% UPPER #EDEEF1
+  Variant2 [COMP 108x41] fill:#1B2430 r100 ; Plex Medium 14/150% ls-0.5% UPPER #EDEEF1
 AVAIL Secondary button - large [COMP 195x158]
-  Default [COMP 151x48] H gap8 pad12,16,12,16 CC fill:#EDEEF1 stroke:#4A4E55/1 r100 ; "Work with us" Plex Regular 16/150% ls2% UPPER #1B2430
-  Variant2 [COMP 153x48] fill:#4A4E55 r100 ; Plex Medium 16/150% ls2% UPPER #EDEEF1
+  Default [COMP 151x48] H gap8 pad12,16,12,16 CC fill:#EDEEF1 stroke:#4A4E55/1 r100 ; "Work with us" Plex Regular 16/150% ls-0.5% UPPER #1B2430
+  Variant2 [COMP 153x48] fill:#4A4E55 r100 ; Plex Medium 16/150% ls-0.5% UPPER #EDEEF1
 AVAIL Secondary button - mobile [COMP 176x144]
-  Default [COMP 132x41] H gap8 pad10,14,10,14 CC fill:#EDEEF1 stroke:#4A4E55/1 r100 ; Plex Regular 14/150% ls2% UPPER #1B2430
-  Variant2 [COMP 134x41] fill:#4A4E55 r100 ; Plex Medium 14/150% ls2% UPPER #EDEEF1
+  Default [COMP 132x41] H gap8 pad10,14,10,14 CC fill:#EDEEF1 stroke:#4A4E55/1 r100 ; Plex Regular 14/150% ls-0.5% UPPER #1B2430
+  Variant2 [COMP 134x41] fill:#4A4E55 r100 ; Plex Medium 14/150% ls-0.5% UPPER #EDEEF1
 AVAIL return to site [COMP 137x81]   dark-background version (AVAIL header is ink #1B2430)
   State=Default [COMP 127x21] H gap5 CC
     [ and ] Nunito ExtraLight 20/100% #EDEEF1 ; "return to site" Plex Regular 14/150% #EDEEF1

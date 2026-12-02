@@ -23,23 +23,25 @@ export const spacing = { 4: '4px', 6: '6px', 8: '8px', 10: '10px', 12: '12px', 1
 
 export const radius = { sm: '4px', md: '8px', pill: '9999px' };
 
+export const tracking = { display: '-0.02em', heading: '-0.01em', body: '-0.005em' };
+
 export const fontFamily = { sans: ['"IBM Plex Sans"', 'sans-serif'] };
 
 export const typography = {
   "display/hero": {
     "fontFamily": "IBM Plex Sans",
-    "fontWeight": 600,
+    "fontWeight": 500,
     "fontSize": 56,
     "lineHeight": 64,
-    "letterSpacingPercent": 0,
+    "letterSpacingPercent": -2,
     "textTransform": "none"
   },
   "heading/section": {
     "fontFamily": "IBM Plex Sans",
-    "fontWeight": 600,
+    "fontWeight": 400,
     "fontSize": 22,
     "lineHeight": 30,
-    "letterSpacingPercent": 0,
+    "letterSpacingPercent": -1,
     "textTransform": "none"
   },
   "heading/card": {
@@ -47,7 +49,7 @@ export const typography = {
     "fontWeight": 500,
     "fontSize": 16,
     "lineHeight": 24,
-    "letterSpacingPercent": 0,
+    "letterSpacingPercent": -1,
     "textTransform": "none"
   },
   "body/default": {
@@ -55,7 +57,7 @@ export const typography = {
     "fontWeight": 400,
     "fontSize": 15,
     "lineHeight": 24,
-    "letterSpacingPercent": 0,
+    "letterSpacingPercent": -0.5,
     "textTransform": "none"
   },
   "body/large": {
@@ -63,7 +65,7 @@ export const typography = {
     "fontWeight": 400,
     "fontSize": 17,
     "lineHeight": 27.2,
-    "letterSpacingPercent": 0,
+    "letterSpacingPercent": -0.5,
     "textTransform": "none"
   },
   "body/small": {
@@ -71,15 +73,15 @@ export const typography = {
     "fontWeight": 400,
     "fontSize": 13,
     "lineHeight": 20,
-    "letterSpacingPercent": 0,
+    "letterSpacingPercent": -0.5,
     "textTransform": "none"
   },
   "label/caps": {
     "fontFamily": "IBM Plex Sans",
-    "fontWeight": 600,
+    "fontWeight": 500,
     "fontSize": 11,
     "lineHeight": 16,
-    "letterSpacingPercent": 0,
+    "letterSpacingPercent": -0.5,
     "textTransform": "uppercase"
   },
   "avail/hero-h1": {
@@ -87,12 +89,12 @@ export const typography = {
     "fontWeight": 400,
     "fontSize": 40,
     "lineHeight": 56,
-    "letterSpacingPercent": 0,
+    "letterSpacingPercent": -2,
     "textTransform": "uppercase"
   },
   "avail/wordmark": {
     "fontFamily": "IBM Plex Sans",
-    "fontWeight": 600,
+    "fontWeight": 500,
     "fontSize": 24,
     "lineHeight": 32,
     "letterSpacingPercent": 0,
@@ -103,7 +105,7 @@ export const typography = {
     "fontWeight": 400,
     "fontSize": 28,
     "lineHeight": 36,
-    "letterSpacingPercent": 2,
+    "letterSpacingPercent": -2,
     "textTransform": "uppercase"
   },
   "avail/cta-title": {
@@ -111,7 +113,7 @@ export const typography = {
     "fontWeight": 500,
     "fontSize": 20,
     "lineHeight": 28,
-    "letterSpacingPercent": 2,
+    "letterSpacingPercent": -1,
     "textTransform": "uppercase"
   },
   "avail/subhead": {
@@ -119,7 +121,7 @@ export const typography = {
     "fontWeight": 400,
     "fontSize": 20,
     "lineHeight": 28,
-    "letterSpacingPercent": 2,
+    "letterSpacingPercent": -1,
     "textTransform": "uppercase"
   },
   "avail/stat-number": {
@@ -127,7 +129,7 @@ export const typography = {
     "fontWeight": 500,
     "fontSize": 28,
     "lineHeight": 36,
-    "letterSpacingPercent": 2,
+    "letterSpacingPercent": -2,
     "textTransform": "none"
   },
   "avail/panel-intro": {
@@ -143,7 +145,7 @@ export const typography = {
     "fontWeight": 400,
     "fontSize": 15,
     "lineHeight": 24,
-    "letterSpacingPercent": 0,
+    "letterSpacingPercent": -0.5,
     "textTransform": "none"
   },
   "avail/body": {
@@ -151,7 +153,7 @@ export const typography = {
     "fontWeight": 400,
     "fontSize": 17,
     "lineHeight": 27.2,
-    "letterSpacingPercent": 0,
+    "letterSpacingPercent": -0.5,
     "textTransform": "none"
   },
   "avail/field-label": {
@@ -159,7 +161,7 @@ export const typography = {
     "fontWeight": 500,
     "fontSize": 14,
     "lineHeight": 20,
-    "letterSpacingPercent": 2,
+    "letterSpacingPercent": -0.5,
     "textTransform": "uppercase"
   },
   "avail/secondary": {
@@ -167,7 +169,7 @@ export const typography = {
     "fontWeight": 400,
     "fontSize": 14,
     "lineHeight": 20,
-    "letterSpacingPercent": 0,
+    "letterSpacingPercent": -0.5,
     "textTransform": "none"
   },
   "avail/button": {
@@ -175,7 +177,7 @@ export const typography = {
     "fontWeight": 400,
     "fontSize": 16,
     "lineHeight": 24,
-    "letterSpacingPercent": 2,
+    "letterSpacingPercent": -0.5,
     "textTransform": "uppercase"
   },
   "avail/toggle-primary": {
@@ -183,7 +185,7 @@ export const typography = {
     "fontWeight": 500,
     "fontSize": 12,
     "lineHeight": 16,
-    "letterSpacingPercent": 0,
+    "letterSpacingPercent": -0.5,
     "textTransform": "uppercase"
   },
   "avail/toggle-secondary": {
@@ -191,7 +193,7 @@ export const typography = {
     "fontWeight": 400,
     "fontSize": 11,
     "lineHeight": 16,
-    "letterSpacingPercent": 0,
+    "letterSpacingPercent": -0.5,
     "textTransform": "uppercase"
   },
   "avail/small-button": {
@@ -199,7 +201,7 @@ export const typography = {
     "fontWeight": 400,
     "fontSize": 11,
     "lineHeight": 16,
-    "letterSpacingPercent": 2,
+    "letterSpacingPercent": -0.5,
     "textTransform": "uppercase"
   },
   "avail/caption": {
@@ -207,7 +209,7 @@ export const typography = {
     "fontWeight": 400,
     "fontSize": 12,
     "lineHeight": 16,
-    "letterSpacingPercent": 0,
+    "letterSpacingPercent": -0.5,
     "textTransform": "none"
   },
   "avail/field-description": {
@@ -215,7 +217,7 @@ export const typography = {
     "fontWeight": 400,
     "fontSize": 13,
     "lineHeight": 20.8,
-    "letterSpacingPercent": 0,
+    "letterSpacingPercent": -0.5,
     "textTransform": "none"
   },
   "avail/hero-body": {
@@ -231,7 +233,7 @@ export const typography = {
     "fontWeight": 500,
     "fontSize": 14,
     "lineHeight": 20,
-    "letterSpacingPercent": 2,
+    "letterSpacingPercent": -0.5,
     "textTransform": "uppercase"
   },
   "avail/finding": {
@@ -239,7 +241,7 @@ export const typography = {
     "fontWeight": 500,
     "fontSize": 18,
     "lineHeight": 23.4,
-    "letterSpacingPercent": 2,
+    "letterSpacingPercent": -1,
     "textTransform": "uppercase"
   }
 };

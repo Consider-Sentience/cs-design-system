@@ -37,5 +37,10 @@
   --font-sans: "IBM Plex Sans", sans-serif;
   --font-bracket: "Nunito", sans-serif;
   --font-accent: "Source Serif 4", serif;
+
+  /* Letter spacing hierarchy: big headlines, medium headings, everything else. */
+  --tracking-display: -0.02em;
+  --tracking-heading: -0.01em;
+  --tracking-body: -0.005em;
 }
 
