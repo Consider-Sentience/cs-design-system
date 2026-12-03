@@ -1,42 +1,105 @@
-/* Text styles from the Figma file. Use as class="cs-text-heading-card". Letter spacing is in em (Figma percent / 100). */
-.cs-text-display-hero { font-family: var(--font-sans); font-weight: 600; font-size: 56px; line-height: 64px; }
-.cs-text-heading-section { font-family: var(--font-sans); font-weight: 600; font-size: 22px; line-height: 30px; }
-.cs-text-heading-card { font-family: var(--font-sans); font-weight: 500; font-size: 16px; line-height: 24px; }
-.cs-text-body-default { font-family: var(--font-sans); font-weight: 400; font-size: 15px; line-height: 24px; }
-.cs-text-body-large { font-family: var(--font-sans); font-weight: 400; font-size: 17px; line-height: 27.2px; }
-.cs-text-body-small { font-family: var(--font-sans); font-weight: 400; font-size: 13px; line-height: 20px; }
-.cs-text-label-caps { font-family: var(--font-sans); font-weight: 600; font-size: 11px; line-height: 16px; text-transform: uppercase; }
-.cs-text-avail-hero-h1 { font-family: var(--font-sans); font-weight: 400; font-size: 40px; line-height: 56px; text-transform: uppercase; }
-.cs-text-avail-wordmark { font-family: var(--font-sans); font-weight: 600; font-size: 24px; line-height: 32px; text-transform: uppercase; }
-.cs-text-avail-section-title { font-family: var(--font-sans); font-weight: 400; font-size: 28px; line-height: 36px; letter-spacing: 0.02em; text-transform: uppercase; }
-.cs-text-avail-cta-title { font-family: var(--font-sans); font-weight: 500; font-size: 20px; line-height: 28px; letter-spacing: 0.02em; text-transform: uppercase; }
-.cs-text-avail-subhead { font-family: var(--font-sans); font-weight: 400; font-size: 20px; line-height: 28px; letter-spacing: 0.02em; text-transform: uppercase; }
-.cs-text-avail-stat-number { font-family: var(--font-sans); font-weight: 500; font-size: 28px; line-height: 36px; letter-spacing: 0.02em; }
-.cs-text-avail-panel-intro { font-family: var(--font-sans); font-weight: 500; font-size: 16px; line-height: 25.6px; letter-spacing: -0.005em; }
-.cs-text-avail-form-field { font-family: var(--font-sans); font-weight: 400; font-size: 15px; line-height: 24px; }
-.cs-text-avail-body { font-family: var(--font-sans); font-weight: 400; font-size: 17px; line-height: 27.2px; }
-.cs-text-avail-field-label { font-family: var(--font-sans); font-weight: 500; font-size: 14px; line-height: 20px; letter-spacing: 0.02em; text-transform: uppercase; }
-.cs-text-avail-secondary { font-family: var(--font-sans); font-weight: 400; font-size: 14px; line-height: 20px; }
-.cs-text-avail-button { font-family: var(--font-sans); font-weight: 400; font-size: 16px; line-height: 24px; letter-spacing: 0.02em; text-transform: uppercase; }
-.cs-text-avail-toggle-primary { font-family: var(--font-sans); font-weight: 500; font-size: 12px; line-height: 16px; text-transform: uppercase; }
-.cs-text-avail-toggle-secondary { font-family: var(--font-sans); font-weight: 400; font-size: 11px; line-height: 16px; text-transform: uppercase; }
-.cs-text-avail-small-button { font-family: var(--font-sans); font-weight: 400; font-size: 11px; line-height: 16px; letter-spacing: 0.02em; text-transform: uppercase; }
-.cs-text-avail-caption { font-family: var(--font-sans); font-weight: 400; font-size: 12px; line-height: 16px; }
-.cs-text-avail-field-description { font-family: var(--font-sans); font-weight: 400; font-size: 13px; line-height: 20.8px; }
-.cs-text-avail-hero-body { font-family: var(--font-sans); font-weight: 400; font-size: 20px; line-height: 32px; letter-spacing: -0.005em; }
-.cs-text-avail-tab { font-family: var(--font-sans); font-weight: 500; font-size: 14px; line-height: 20px; letter-spacing: 0.02em; text-transform: uppercase; }
+/* Text styles from the Figma file, in three groups that match the Figma style folders: website (considersentience.ai), avail (AVAIL app), bearclaw-facts (BEARCLAW and FACTS pages). Letter spacing follows the hierarchy in tokens.css: display -2%, heading -1%, body -0.5%. No SemiBold. Use as class="cs-text-bearclaw-facts-section". Letter spacing is in em (Figma percent / 100). */
+.cs-text-avail-hero-h1 { font-family: var(--font-sans); font-weight: 400; font-size: 40px; line-height: 56px; text-transform: uppercase; letter-spacing: var(--tracking-display); }
+.cs-text-avail-wordmark { font-family: var(--font-sans); font-weight: 500; font-size: 24px; line-height: 32px; text-transform: uppercase; }
+.cs-text-avail-section-title { font-family: var(--font-sans); font-weight: 400; font-size: 28px; line-height: 36px; text-transform: uppercase; letter-spacing: var(--tracking-display); }
+.cs-text-avail-cta-title { font-family: var(--font-sans); font-weight: 500; font-size: 22px; line-height: 27.5px; text-transform: uppercase; letter-spacing: var(--tracking-heading); }
+.cs-text-avail-cta-body { font-family: var(--font-sans); font-weight: 400; font-size: 15px; line-height: 24px; letter-spacing: var(--tracking-body); }
+.cs-text-avail-subhead { font-family: var(--font-sans); font-weight: 400; font-size: 20px; line-height: 28px; text-transform: uppercase; letter-spacing: var(--tracking-heading); }
+.cs-text-avail-stat-number { font-family: var(--font-sans); font-weight: 500; font-size: 28px; line-height: 36px; letter-spacing: var(--tracking-display); }
+.cs-text-avail-panel-intro { font-family: var(--font-sans); font-weight: 500; font-size: 16px; line-height: 25.6px; letter-spacing: var(--tracking-body); }
+.cs-text-avail-form-field { font-family: var(--font-sans); font-weight: 400; font-size: 15px; line-height: 24px; letter-spacing: var(--tracking-body); }
+.cs-text-avail-body { font-family: var(--font-sans); font-weight: 400; font-size: 17px; line-height: 27.2px; letter-spacing: var(--tracking-body); }
+.cs-text-avail-field-label { font-family: var(--font-sans); font-weight: 500; font-size: 14px; line-height: 20px; text-transform: uppercase; letter-spacing: var(--tracking-body); }
+.cs-text-avail-secondary { font-family: var(--font-sans); font-weight: 400; font-size: 14px; line-height: 20px; letter-spacing: var(--tracking-body); }
+.cs-text-avail-button { font-family: var(--font-sans); font-weight: 400; font-size: 16px; line-height: 24px; text-transform: uppercase; letter-spacing: var(--tracking-body); }
+.cs-text-avail-toggle-primary { font-family: var(--font-sans); font-weight: 500; font-size: 12px; line-height: 16px; text-transform: uppercase; letter-spacing: var(--tracking-body); }
+.cs-text-avail-toggle-secondary { font-family: var(--font-sans); font-weight: 400; font-size: 11px; line-height: 16px; text-transform: uppercase; letter-spacing: var(--tracking-body); }
+.cs-text-avail-small-button { font-family: var(--font-sans); font-weight: 400; font-size: 11px; line-height: 16px; text-transform: uppercase; letter-spacing: var(--tracking-body); }
+.cs-text-avail-caption { font-family: var(--font-sans); font-weight: 400; font-size: 12px; line-height: 16px; letter-spacing: var(--tracking-body); }
+.cs-text-avail-field-description { font-family: var(--font-sans); font-weight: 400; font-size: 13px; line-height: 20.8px; letter-spacing: var(--tracking-body); }
+.cs-text-avail-hero-body { font-family: var(--font-sans); font-weight: 400; font-size: 20px; line-height: 32px; letter-spacing: var(--tracking-body); }
+.cs-text-avail-tab { font-family: var(--font-sans); font-weight: 500; font-size: 14px; line-height: 20px; text-transform: uppercase; letter-spacing: var(--tracking-body); }
 
-.cs-text-avail-finding { font-family: var(--font-sans); font-weight: 500; font-size: 18px; line-height: 23.4px; letter-spacing: 0.02em; text-transform: uppercase; }
+.cs-text-avail-finding { font-family: var(--font-sans); font-weight: 500; font-size: 18px; line-height: 23.4px; text-transform: uppercase; letter-spacing: var(--tracking-heading); }
 
-/* AVAIL mobile sizes (below 768px). Hierarchy and ratios match desktop. */
-@media (max-width: 767px) {
-  .cs-text-avail-hero-h1 { font-size: 24px; line-height: 33.6px; }
-  .cs-text-avail-hero-body { font-size: 17px; line-height: 27.2px; }
-  .cs-text-avail-section-title { font-size: 20px; line-height: 28px; }
-  .cs-text-avail-cta-title, .cs-text-avail-subhead { font-size: 16px; line-height: 24px; }
-  .cs-text-avail-stat-number { font-size: 20px; line-height: 28px; }
-  .cs-text-avail-body { font-size: 16px; line-height: 25.6px; }
-  .cs-text-avail-tab { font-size: 12px; line-height: 16px; }
-  .cs-text-avail-button { font-size: 14px; line-height: 21px; }
-  .cs-text-avail-finding { font-size: 16px; line-height: 20.8px; }
+
+/* AVAIL tablet (768-1279px) and mobile (below 768px): text at 18px or below keeps its desktop size; only larger text steps down. */
+@media (max-width: 1279px) {
+  .cs-text-avail-hero-h1 { font-size: 36px; line-height: 46.8px; }
+  .cs-text-avail-hero-body { font-size: 18px; line-height: 28.8px; }
+  .cs-text-avail-section-title { font-size: 26px; line-height: 32.5px; }
+  .cs-text-avail-cta-title { font-size: 20px; line-height: 25px; }
 }
+@media (max-width: 767px) {
+  .cs-text-avail-hero-h1 { font-size: 28px; line-height: 36.4px; }
+  .cs-text-avail-wordmark { font-size: 20px; line-height: 28px; }
+  .cs-text-avail-section-title, .cs-text-avail-stat-number { font-size: 22px; line-height: 27.5px; }
+  .cs-text-avail-cta-title { font-size: 18px; line-height: 22.5px; }
+  .cs-text-avail-subhead { font-size: 18px; line-height: 24px; }
+  .cs-text-avail-hero-body { font-size: 17px; line-height: 27.2px; }
+  .cs-text-avail-body { font-size: 16px; line-height: 25.6px; }
+}
+
+/* Website (considersentience.ai). Desktop 1280+, tablet 800-1279, mobile below 800. Accent = Source Serif 4 Medium Italic at about 1.1x the words beside it. */
+.cs-text-website-headline-hero { font-family: var(--font-sans); font-weight: 400; font-size: 40px; line-height: 120%; letter-spacing: var(--tracking-display); }
+.cs-text-website-accent-hero { font-family: var(--font-accent); font-style: italic; font-weight: 500; font-size: 44px; line-height: 120%; letter-spacing: var(--tracking-display); }
+.cs-text-website-headline-page { font-family: var(--font-sans); font-weight: 400; font-size: 32px; line-height: 120%; letter-spacing: var(--tracking-display); }
+.cs-text-website-accent-page { font-family: var(--font-accent); font-style: italic; font-weight: 500; font-size: 35px; line-height: 120%; letter-spacing: var(--tracking-display); }
+.cs-text-website-heading-section { font-family: var(--font-sans); font-weight: 400; font-size: 24px; line-height: 120%; letter-spacing: var(--tracking-heading); }
+.cs-text-website-accent-section { font-family: var(--font-accent); font-style: italic; font-weight: 500; font-size: 26px; line-height: 120%; letter-spacing: var(--tracking-heading); }
+.cs-text-website-heading-card { font-family: var(--font-sans); font-weight: 500; font-size: 22px; line-height: 120%; letter-spacing: var(--tracking-heading); }
+.cs-text-website-accent-number { font-family: var(--font-accent); font-style: italic; font-weight: 500; font-size: 20px; line-height: 120%; letter-spacing: var(--tracking-heading); }
+.cs-text-website-accent-badge { font-family: var(--font-accent); font-style: italic; font-weight: 500; font-size: 16px; line-height: 120%; letter-spacing: var(--tracking-body); }
+.cs-text-website-accent-display { font-family: var(--font-accent); font-style: italic; font-weight: 500; font-size: 56px; line-height: 120%; letter-spacing: var(--tracking-display); }
+.cs-text-website-body-lead { font-family: var(--font-sans); font-weight: 400; font-size: 24px; line-height: 160%; letter-spacing: var(--tracking-body); }
+.cs-text-website-body { font-family: var(--font-sans); font-weight: 400; font-size: 20px; line-height: 160%; letter-spacing: var(--tracking-body); }
+.cs-text-website-body-card { font-family: var(--font-sans); font-weight: 400; font-size: 18px; line-height: 145%; letter-spacing: var(--tracking-body); }
+.cs-text-website-footer { font-family: var(--font-sans); font-weight: 400; font-size: 14px; line-height: 120%; letter-spacing: var(--tracking-body); }
+@media (max-width: 1279px) {
+  .cs-text-website-headline-hero { font-size: 36px; }
+  .cs-text-website-accent-hero { font-size: 40px; }
+  .cs-text-website-headline-page { font-size: 28px; }
+  .cs-text-website-accent-page { font-size: 31px; }
+  .cs-text-website-heading-section { font-size: 22px; }
+  .cs-text-website-accent-section { font-size: 24px; }
+  .cs-text-website-heading-card { font-size: 20px; }
+  .cs-text-website-accent-number { font-size: 18px; }
+  .cs-text-website-accent-badge { font-size: 16px; }
+  .cs-text-website-accent-display { font-size: 48px; }
+  .cs-text-website-body-lead { font-size: 20px; }
+  .cs-text-website-body { font-size: 18px; }
+  .cs-text-website-body-card { font-size: 16px; }
+  .cs-text-website-footer { font-size: 14px; }
+}
+@media (max-width: 799px) {
+  .cs-text-website-headline-hero { font-size: 24px; }
+  .cs-text-website-accent-hero { font-size: 26px; }
+  .cs-text-website-headline-page { font-size: 24px; }
+  .cs-text-website-accent-page { font-size: 26px; }
+  .cs-text-website-heading-section { font-size: 18px; }
+  .cs-text-website-accent-section { font-size: 20px; }
+  .cs-text-website-heading-card { font-size: 18px; }
+  .cs-text-website-accent-number { font-size: 16px; }
+  .cs-text-website-accent-badge { font-size: 14px; }
+  .cs-text-website-accent-display { font-size: 40px; }
+  .cs-text-website-body-lead { font-size: 18px; }
+  .cs-text-website-body { font-size: 16px; }
+  .cs-text-website-body-card { font-size: 14px; }
+  .cs-text-website-footer { font-size: 12px; }
+}
+.cs-text-website-button-jumbo { font-family: var(--font-sans); font-weight: 400; font-size: 20px; line-height: 150%; letter-spacing: var(--tracking-body); }
+.cs-text-website-button-jumbo-accent { font-family: var(--font-accent); font-style: italic; font-weight: 500; font-size: 20px; line-height: 150%; letter-spacing: var(--tracking-body); }
+.cs-text-website-button-large { font-family: var(--font-sans); font-weight: 400; font-size: 16px; line-height: 150%; letter-spacing: var(--tracking-body); }
+.cs-text-website-button-large-accent { font-family: var(--font-accent); font-style: italic; font-weight: 500; font-size: 16px; line-height: 150%; letter-spacing: var(--tracking-body); }
+.cs-text-website-button-mobile { font-family: var(--font-sans); font-weight: 400; font-size: 14px; line-height: 150%; letter-spacing: var(--tracking-body); }
+.cs-text-website-button-mobile-accent { font-family: var(--font-accent); font-style: italic; font-weight: 500; font-size: 14px; line-height: 150%; letter-spacing: var(--tracking-body); }
+
+/* BEARCLAW and FACTS pages. Sizes come from the --text-bearclaw-facts-* tokens and step down at tablet and mobile on their own. */
+.cs-text-bearclaw-facts-display { font: var(--text-bearclaw-facts-display); letter-spacing: var(--tracking-display); color: var(--color-ink); }
+.cs-text-bearclaw-facts-section { font: var(--text-bearclaw-facts-section); letter-spacing: var(--tracking-display); color: var(--color-ink); }
+.cs-text-bearclaw-facts-subsection { font: var(--text-bearclaw-facts-subsection); letter-spacing: var(--tracking-heading); color: var(--color-ink); }
+.cs-text-bearclaw-facts-card-title { font: var(--text-bearclaw-facts-card-title); letter-spacing: var(--tracking-heading); color: var(--color-slate); }
+.cs-text-bearclaw-facts-lead { font: var(--text-bearclaw-facts-lead); letter-spacing: var(--tracking-body); color: var(--color-slate); }
+.cs-text-bearclaw-facts-body { font: var(--text-bearclaw-facts-body); letter-spacing: var(--tracking-body); color: var(--color-slate); }
+.cs-text-bearclaw-facts-small { font: var(--text-bearclaw-facts-small); letter-spacing: var(--tracking-body); color: var(--color-slate); }
+.cs-text-bearclaw-facts-label { font: var(--text-bearclaw-facts-label); letter-spacing: var(--tracking-body); text-transform: uppercase; }

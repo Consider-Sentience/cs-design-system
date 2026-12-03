@@ -37,5 +37,54 @@
   --font-sans: "IBM Plex Sans", sans-serif;
   --font-bracket: "Nunito", sans-serif;
   --font-accent: "Source Serif 4", serif;
+
+  /* BEARCLAW and FACTS type scale, the sizes BEARCLAW and FACTS used through December 1, kept as the standard.
+     Font shorthands; sizes step down at tablet (below 1280px) and mobile (below 800px) in the media queries at the end of this file.
+     Section and subsection headings are ink; card titles, body and secondary text are slate. Pair each with its tracking token:
+     display and section -> --tracking-display, subsection and card title -> --tracking-heading, the rest -> --tracking-body.
+     Which role to use:
+       display: the page name (BEARCLAW, FACTS). section: each main section. subsection: a titled block inside a section. card-title: the title inside a card.
+       lead: the one intro paragraph under the page name (never section intros). body: section intros, ordinary paragraphs and card text.
+       small: supporting text, never body size: callouts and warnings (e.g. "Pilot, not a finished benchmark"), notes, footnotes, captions, table cells, chart labels.
+       label: uppercase eyebrows, tags, status badges, table headers, callout titles.
+       Ink for display, section and subsection; slate for everything else; rust only for labels and eyebrows. */
+  --text-bearclaw-facts-display: 500 56px/64px var(--font-sans);
+  --text-bearclaw-facts-section: 500 22px/30px var(--font-sans);
+  --text-bearclaw-facts-subsection: 500 18px/26px var(--font-sans);
+  --text-bearclaw-facts-card-title: 500 16px/24px var(--font-sans);
+  --text-bearclaw-facts-lead: 400 17px/27px var(--font-sans);
+  --text-bearclaw-facts-body: 400 15px/24px var(--font-sans);
+  --text-bearclaw-facts-small: 400 13px/20px var(--font-sans);
+  --text-bearclaw-facts-label: 500 11px/16px var(--font-sans);
+
+  /* BEARCLAW and FACTS spacing hierarchy: between sections, between subsections, heading to its content, between stacked items, card padding. */
+  --space-bearclaw-facts-section: 64px;
+  --space-bearclaw-facts-subsection: 32px;
+  --space-bearclaw-facts-heading: 12px;
+  --space-bearclaw-facts-stack: 16px;
+  --space-bearclaw-facts-card: 24px;
+
+
+  /* Letter spacing hierarchy: big headlines, medium headings, everything else. */
+  --tracking-display: -0.02em;
+  --tracking-heading: -0.01em;
+  --tracking-body: -0.005em;
 }
 
+@media (max-width: 1279px) {
+  :root {
+    --text-bearclaw-facts-display: 500 48px/56px var(--font-sans);
+    --space-bearclaw-facts-section: 56px;
+    --space-bearclaw-facts-card: 20px;
+  }
+}
+
+@media (max-width: 799px) {
+  :root {
+    --text-bearclaw-facts-display: 500 40px/48px var(--font-sans);
+    --space-bearclaw-facts-section: 48px;
+    --space-bearclaw-facts-subsection: 24px;
+    --space-bearclaw-facts-stack: 12px;
+    --space-bearclaw-facts-card: 16px;
+  }
+}

@@ -1,6 +1,6 @@
 {
   "name": "cs-design-system",
-  "version": "0.1.0",
+  "version": "0.6.0",
   "description": "Shared design tokens and components for Consider Sentience projects",
   "type": "module",
   "main": "tokens.js",
@@ -10,13 +10,15 @@
     "./tokens.json": "./tokens.json",
     "./nav-link.css": "./nav-link.css",
     "./typography.css": "./typography.css",
-    "./assets/*": "./assets/*"
+    "./assets/*": "./assets/*",
+    "./components.css": "./components.css"
   },
   "files": [
     "tokens.js",
     "tokens.css",
     "tokens.json",
     "nav-link.css",
+    "components.css",
     "typography.css",
     "assets",
     "figma"

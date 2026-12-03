@@ -1,0 +1,55 @@
+/* Shared components for AVAIL, BEARCLAW and FACTS. Import after tokens.css.
+   Mobile rule: text at 18px or below keeps its desktop size on phones; only larger text (stat numbers, headings) steps down.
+   The same component looks the same in every product: same sizes, colors and spacing.
+   Rust (--color-rust) is the accent for numbers, links and eyebrows. Dark rust (--color-rust-deep) is not used for text or links;
+   it is only an extra series color in charts. Status colors (pass / fail) are only for scores. */
+
+/* Eyebrow: small uppercase label above a heading or block. */
+.cs-eyebrow { font: 500 11px/16px var(--font-sans); letter-spacing: var(--tracking-body); text-transform: uppercase; color: var(--color-rust); margin: 0; }
+
+/* Text link with an optional trailing arrow. */
+.cs-link { display: inline; font: 500 15px/24px var(--font-sans); letter-spacing: var(--tracking-body); color: var(--color-rust); text-decoration: none; }
+.cs-link svg { display: inline-block; width: 14px; height: 14px; margin-left: 6px; vertical-align: -2px; }
+.cs-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+/* Bar chart: one row per item, label / bar / value. */
+.cs-bar-chart { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.cs-bar-row { display: grid; grid-template-columns: 140px minmax(0, 1fr) 56px; align-items: center; gap: 16px; }
+.cs-bar-label { font: 500 14px/150% var(--font-sans); letter-spacing: var(--tracking-body); color: var(--color-ink); }
+.cs-bar-track { height: 20px; border-radius: 4px; background: var(--color-then-tint); overflow: hidden; }
+.cs-bar-fill { display: block; height: 100%; border-radius: 4px; background: var(--color-rust); }
+.cs-bar-fill.is-pass { background: var(--color-status-pass); }
+.cs-bar-fill.is-mid { background: var(--color-rust); }
+.cs-bar-fill.is-fail { background: var(--color-status-fail); }
+.cs-bar-value { font: 400 14px/150% var(--font-sans); letter-spacing: var(--tracking-body); color: var(--color-slate); text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.cs-bar-note { font: 400 14px/150% var(--font-sans); letter-spacing: var(--tracking-body); color: rgba(74, 78, 85, 0.7); margin: 0; }
+
+/* Stat list: a big number next to the sentence it belongs to (e.g. "0 of 4 models named a cost..."). */
+.cs-stat-list { display: grid; gap: 16px; }
+.cs-stat-row { display: grid; grid-template-columns: 140px minmax(0, 1fr); gap: 16px; align-items: baseline; }
+.cs-stat-number { font: 500 28px/120% var(--font-sans); letter-spacing: var(--tracking-display); color: var(--color-rust); }
+.cs-stat-text { font: 400 15px/24px var(--font-sans); letter-spacing: var(--tracking-body); color: var(--color-slate); margin: 0; }
+
+/* Call-to-action band on a dark panel: title line, then links. */
+.cs-cta { display: flex; flex-direction: column; align-items: center; gap: 16px; background: var(--color-ink); border-radius: 8px; padding: 32px 24px; text-align: center; }
+.cs-cta-title { font: 500 16px/24px var(--font-sans); letter-spacing: var(--tracking-heading); color: var(--color-cloud); margin: 0; }
+.cs-cta-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 32px; }
+
+/* Table: header 14 Medium uppercase rust, the row name (model, assistant, site, date) 14 Medium ink, every other cell 14 Regular slate.
+   Row names match bar chart labels (14 Medium ink) so lists of models look the same in tables and charts.
+   The same values are exposed as variables for tables built from plain elements. */
+:root {
+  --cs-table-head-font: 500 14px/20px var(--font-sans);
+  --cs-table-name-font: 500 14px/22px var(--font-sans);
+  --cs-table-cell-font: 400 14px/22px var(--font-sans);
+}
+.cs-table-head { font: var(--cs-table-head-font); letter-spacing: var(--tracking-body); text-transform: uppercase; color: var(--color-rust); text-align: left; }
+.cs-table-name { font: var(--cs-table-name-font); letter-spacing: var(--tracking-body); color: var(--color-ink); }
+.cs-table-cell { font: var(--cs-table-cell-font); letter-spacing: var(--tracking-body); color: var(--color-slate); }
+
+@media (max-width: 799px) {
+  .cs-bar-row { grid-template-columns: 104px minmax(0, 1fr) 48px; gap: 12px; }
+  .cs-bar-track { height: 16px; }
+  .cs-stat-row { grid-template-columns: 1fr; gap: 4px; }
+  .cs-stat-number { font-size: 22px; }
+}

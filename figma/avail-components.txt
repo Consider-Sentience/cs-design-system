@@ -60,7 +60,7 @@ AVAIL Finding card [COMP 372xHUG] V gap8 pad24 fill:#EDEEF1 stroke:#C97C2E/1 r8 
   label "linked to that organization's own website" Regular 14/160% #1B2430 (13 on mobile)
 AVAIL Assistant bar chart [COMP 768xHUG] V gap16 pad24 fill:#EDEEF1 stroke:#C97C2E/1 r8
   caption V gap4: "It depends on the assistant" avail/finding UPPER #C97C2E ; "When a question didn't name an organization, the share of each assistant's answers that linked to any of the 10 organizations" Regular 14 #1B2430
-  rows V gap12: name 120 wide | track FILL x12 r4 fill:#4A4E55@0.1 with value bar fill:#C97C2E r4 (width = share) | "48%" 56 wide right-aligned, Medium #1B2430
+  rows V gap12 (shared bar chart, cs-bar-*): name 140 wide Medium 14 #1B2430 | track FILL x20 r4 fill:#E3E5E8 with value bar fill:#C97C2E r4 (width = share) | "48%" 56 wide right-aligned, Regular 14 #4A4E55
   Every bar has its value printed, so color is never the only cue (rust on cloud is 2.8:1).
 AVAIL Result cell [COMP SET 120xHUG] H gap6 center ; prop State = Cited | Cited some | Not cited | Unavailable | Checking
   One cell of the tracker's by-question grid (one question x one assistant, latest run). Each question is asked 3 times per run.
